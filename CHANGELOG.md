@@ -4,6 +4,7 @@
 
 **Commits:**
 
+- upgrade central-publishing to 0.12.0 from 0.11.0 ([b5fa139](https://github.com/networknt/light-kafka/commit/b5fa13959bff2d3233683fdc5574926507191bb7)) (by Steve Hu)
 - upgrade to version 2.4.2 before release in patch branch ([3d73b77](https://github.com/networknt/light-kafka/commit/3d73b77e3a9039f94d35152add480dec0280cee7)) (by Steve Hu)
 - upgrade jackson to 2.22.4 from 2.22.3 ([2509363](https://github.com/networknt/light-kafka/commit/2509363069012eda46220d859626320869942e47)) (by Steve Hu)
 
