@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.4.2](https://github.com/networknt/light-kafka/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([3d73b77](https://github.com/networknt/light-kafka/commit/3d73b77e3a9039f94d35152add480dec0280cee7)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([2509363](https://github.com/networknt/light-kafka/commit/2509363069012eda46220d859626320869942e47)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/light-kafka/tree/2.4.1) (2026-10-11)
 
 **Commits:**
